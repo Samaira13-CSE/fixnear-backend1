@@ -1,7 +1,7 @@
 
-const express = require("express");
-const bcrypt = require("bcryptjs");
-const jwt = require("jsonwebtoken");
+const User = require("./User");
+const Provider = require("./Provider");
+const { protect } = require("./auth");
 
 const User = require("../models/User");
 const Provider = require("../models/Provider");
